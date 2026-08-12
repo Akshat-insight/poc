@@ -13,7 +13,7 @@ variables:
   # General Configuration
   location: 'centralus'
   templateFile: 'webapp.bicep'
-  subscriptionId: 'YOUR-AZURE-SUBSCRIPTION-ID'
+  subscriptionId: 'ca71ec43-45b2-4785-bdea-be1adbac9926'
   
   # Stage 1 - Dev Variables
   azServiceConnectionDev: 'sc-eshoponweb-dev'
