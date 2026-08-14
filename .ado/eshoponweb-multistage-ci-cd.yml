@@ -18,19 +18,19 @@ variables:
   # Stage 1 - Dev Variables
   azServiceConnectionDev: 'sc-eshoponweb-dev'
   rgDev: 'rg-eshoponweb-dev'
-  webAppNameDev: 'app-eshoponweb-dev'
+  webAppNameDev: 'app-eshoponweb-dev-akshat0024'
   keyVaultDev: 'kv-eshoponweb-dev'
 
   # Stage 2 - QA Variables
   azServiceConnectionQa: 'sc-eshoponweb-qa'
   rgQa: 'rg-eshoponweb-qa'
-  webAppNameQa: 'app-eshoponweb-qa'
+  webAppNameQa: 'app-eshoponweb-qa-akshat0024'
   keyVaultQa: 'kv-eshoponweb-qa'
 
   # Stage 3 - Prod Variables
   azServiceConnectionProd: 'sc-eshoponweb-prod'
   rgProd: 'rg-eshoponweb-prod'
-  webAppNameProd: 'app-eshoponweb-prod'
+  webAppNameProd: 'app-eshoponweb-prod-akshat0024'
   keyVaultProd: 'kv-eshoponweb-prod'
 
 stages:
